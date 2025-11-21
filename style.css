@@ -1,0 +1,19 @@
+<style>
+:root{--accent:#0b63ff;--muted:#6b7280;--paper:#fbfdff}
+*{box-sizing:border-box;margin:0;padding:0}
+body{font-family:Inter,Arial;line-height:1.5;background:#f9fbff;color:#111827}
+.container{max-width:900px;margin:30px auto;padding:26px;background:var(--paper);border-radius:12px;box-shadow:0 10px 25px rgba(0,0,0,0.06)}
+.header{display:flex;gap:20px;align-items:center;margin-bottom:20px}
+.avatar{width:90px;height:90px;border-radius:12px;background:linear-gradient(135deg,var(--accent),#6c5ce7);display:flex;align-items:center;justify-content:center;color:white;font-size:28px;font-weight:bold}
+h1{font-size:24px}
+.muted{color:var(--muted);font-size:14px}
+.grid{display:grid;grid-template-columns:1fr 300px;gap:20px}
+.card{padding:16px;border-radius:10px;border:1px solid rgba(0,0,0,0.05);background:white;margin-bottom:14px}
+.section-title{font-size:16px;font-weight:700;margin-bottom:10px}
+.skills{display:flex;flex-wrap:wrap;gap:8px;list-style:none}
+.skills li{background:#eef2ff;padding:6px 12px;border-radius:50px;font-size:13px;color:#0b3bff}
+.contact-row{display:flex;flex-direction:column;gap:8px}
+footer{text-align:center;margin-top:20px;font-size:13px;color:var(--muted)}
+.project,.experience{margin-bottom:12px}
+@media(max-width:880px){.grid{grid-template-columns:1fr}.avatar{width:70px;height:70px;font-size:22px}}
+</style>
